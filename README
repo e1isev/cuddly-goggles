@@ -1,1 +1,34 @@
+# TriSync AI Training Platform
 
+TriSync is a personalised triathlon-focused training platform that combines swimming, running, and strength programming with an adaptive AI engine. The platform provides an onboarding questionnaire, automated session planning, Garmin activity synchronisation, and a weekly review dashboard that keeps athletes accountable while highlighting progress trends.
+
+## Core Pillars
+- **Onboarding** – A detailed questionnaire that captures goals, current fitness level, available equipment, time constraints, and injury history to seed the athlete profile.
+- **AI Engine** – Generates swim, run, and strength workouts tailored to the athlete profile and adapts them weekly according to completed training data and performance trends.
+- **Planner** – A colour-coded weekly calendar that organises prescribed sessions by discipline for quick at-a-glance planning.
+- **Logging** – Set-by-set workout capture for strength, distance and pacing for swim/run, and perceived effort logging to enrich the feedback loop.
+- **Progress** – Weekly review dashboards showcasing completion rates, performance metrics, and AI-generated insights.
+- **Content** – A searchable exercise and drill library that contains instructions and form cues across all disciplines.
+- **Integrations** – First-class Garmin Connect integration with OAuth, webhooks, and smart matching between prescribed and completed workouts.
+
+## Repository Structure
+```
+README                – Platform overview
+/docs
+  architecture.md     – System architecture & component responsibilities
+  ai_engine.md        – Prompting strategies and adaptation logic
+  garmin_integration.md – OAuth flow and activity ingestion details
+  data_models.md      – Database entity definitions and relationships
+  ui_components.md    – UI design system and page-level wireframes
+```
+
+## Getting Started
+1. Review `docs/architecture.md` for a holistic view of the platform.
+2. Dive into Garmin specifics via `docs/garmin_integration.md` to understand authentication, webhooks, and activity parsing.
+3. Follow `docs/ai_engine.md` for instructions on configuring the AI workflows and weekly adaptation cadence.
+4. Use `docs/ui_components.md` to align product design efforts with the colour-coded UX direction.
+
+## Status
+- High-fidelity prototype completed.
+- Foundational UI components scaffolded based on the design system described in `docs/ui_components.md`.
+- Current checkpoint captured; next steps involve refining the design to match the guidelines captured in this repository and fleshing out the AI and Garmin integration pipelines.
